@@ -1,0 +1,1410 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.26.0206.0336                               -->
+<workbook original-version='18.1' source-build='2025.3.3 (20253.26.0206.0336)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='订单 (超市数据)' inline='true' name='federated.1sdajq11ony9yj195d75z14rs61q' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='超市数据' name='excel-direct.1itm9mv0ki084x17ke4ys0i7g3z4'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='D:/cxdownload/超市数据.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.1itm9mv0ki084x17ke4ys0i7g3z4' name='订单' table='[订单$]' type='table'>
+          <columns gridOrigin='A1:S9944:no:A1:S9944:0' header='yes' outcome='6'>
+            <column datatype='string' name='订单 Id' ordinal='0' />
+            <column datatype='string' name='产品名称' ordinal='1' />
+            <column datatype='string' name='制造商' ordinal='2' />
+            <column datatype='string' name='类别' ordinal='3' />
+            <column datatype='string' name='子类别' ordinal='4' />
+            <column datatype='string' name='国家' ordinal='5' />
+            <column datatype='string' name='区域' ordinal='6' />
+            <column datatype='string' name='省/自治区' ordinal='7' />
+            <column datatype='string' name='城市' ordinal='8' />
+            <column datatype='string' name='客户名称' ordinal='9' />
+            <column datatype='string' name='客户类型' ordinal='10' />
+            <column datatype='date' name='订单日期' ordinal='11' />
+            <column datatype='date' name='发货日期' ordinal='12' />
+            <column datatype='string' name='装运模式' ordinal='13' />
+            <column datatype='integer' name='利润' ordinal='14' />
+            <column datatype='real' name='折扣' ordinal='15' />
+            <column datatype='integer' name='数量' ordinal='16' />
+            <column datatype='integer' name='销售额' ordinal='17' />
+            <column datatype='integer' name='毛利润' ordinal='18' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[订单]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:S9944:no:A1:S9944:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>订单 Id</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[订单 Id]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>订单 Id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>产品名称</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[产品名称]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>产品名称</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>制造商</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[制造商]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>制造商</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>类别</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[类别]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>类别</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>子类别</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[子类别]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>子类别</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>国家</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[国家]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>国家</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>区域</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[区域]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>区域</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>省/自治区</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[省/自治区]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>省/自治区</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>城市</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[城市]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>城市</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>客户名称</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[客户名称]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>客户名称</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>客户类型</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[客户类型]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>客户类型</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>订单日期</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[订单日期]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>订单日期</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>发货日期</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[发货日期]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>发货日期</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>装运模式</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[装运模式]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>装运模式</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LZH_RCN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>利润</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[利润]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>利润</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>折扣</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[折扣]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>折扣</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>数量</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[数量]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>数量</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>销售额</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[销售额]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>销售额</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>毛利润</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[毛利润]</local-name>
+            <parent-name>[订单]</parent-name>
+            <remote-alias>毛利润</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='环比利润增速' datatype='real' name='[Calculation_0324369494241280]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='(sum([利润])-lookup(sum([利润]),-1))/ABS(lookup(sum([利润]),-1))'>
+          <table-calc ordering-type='Rows' />
+        </calculation>
+      </column>
+      <column caption='类别整体总利润' datatype='integer' name='[Calculation_0324369497870338]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{fixed[类别]:sum([利润])}' />
+      </column>
+      <column caption='利润排名' datatype='integer' name='[Calculation_0324369498685443]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='rank(sum([利润]))'>
+          <table-calc ordering-type='Rows' />
+        </calculation>
+      </column>
+      <column caption='盈亏标签' datatype='string' name='[Calculation_0324369498947589]' role='measure' type='nominal'>
+        <calculation class='tableau' formula='if sum([利润])&gt;0 then &quot;盈利品类&quot; else &quot;亏损品类&quot; end' />
+      </column>
+      <column caption='全品类平均利润' datatype='real' name='[Calculation_0324369500336134]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='window_avg(sum([利润]))'>
+          <table-calc ordering-type='Rows' />
+        </calculation>
+      </column>
+      <column caption='订单' datatype='table' name='[__tableau_internal_object_id__].[订单_F203EFB5A08344C5A5370BB68AC6DB1B]' role='measure' type='quantitative' />
+      <column datatype='date' name='[订单日期]' role='dimension' type='ordinal' />
+      <column-instance column='[订单日期]' derivation='Month' name='[mn:订单日期:ok]' pivot='key' type='ordinal' />
+      <column-instance column='[Calculation_0324369498947589]' derivation='User' name='[usr:Calculation_0324369498947589:nk]' pivot='key' type='nominal' />
+      <column-instance column='[订单日期]' derivation='Year' name='[yr:订单日期:ok]' pivot='key' type='ordinal' />
+      <group caption='操作(年(订单日期),月(订单日期))' hidden='true' name='[Action (YEAR(订单日期),MONTH(订单日期))]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[yr:订单日期:ok]' />
+          <groupfilter function='level-members' level='[mn:订单日期:ok]' />
+        </groupfilter>
+      </group>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='zh_CN' class='hyper' dbname='C:/Users/86138/AppData/Local/Temp/TableauTemp/#TableauTemp_1gcungf0ccjp6z126x8281gwfehp.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='06/17/2026 12:50:18 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>订单 Id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[订单 Id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>订单 Id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>订单</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2418</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>产品名称</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[产品名称]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>产品名称</remote-alias>
+              <ordinal>1</ordinal>
+              <family>订单</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2104</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>制造商</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[制造商]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>制造商</remote-alias>
+              <ordinal>2</ordinal>
+              <family>订单</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>71</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>类别</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[类别]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>类别</remote-alias>
+              <ordinal>3</ordinal>
+              <family>订单</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>子类别</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[子类别]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>子类别</remote-alias>
+              <ordinal>4</ordinal>
+              <family>订单</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>国家</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[国家]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>国家</remote-alias>
+              <ordinal>5</ordinal>
+              <family>订单</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>区域</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[区域]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>区域</remote-alias>
+              <ordinal>6</ordinal>
+              <family>订单</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>省/自治区</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[省/自治区]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>省/自治区</remote-alias>
+              <ordinal>7</ordinal>
+              <family>订单</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>33</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>城市</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[城市]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>城市</remote-alias>
+              <ordinal>8</ordinal>
+              <family>订单</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>662</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>客户名称</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[客户名称]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>客户名称</remote-alias>
+              <ordinal>9</ordinal>
+              <family>订单</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1130</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>客户类型</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[客户类型]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>客户类型</remote-alias>
+              <ordinal>10</ordinal>
+              <family>订单</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>订单日期</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[订单日期]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>订单日期</remote-alias>
+              <ordinal>11</ordinal>
+              <family>订单</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1397</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>发货日期</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[发货日期]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>发货日期</remote-alias>
+              <ordinal>12</ordinal>
+              <family>订单</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1558</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>装运模式</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[装运模式]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>装运模式</remote-alias>
+              <ordinal>13</ordinal>
+              <family>订单</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LZH_RCN' />
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>利润</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[利润]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>利润</remote-alias>
+              <ordinal>14</ordinal>
+              <family>订单</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1527</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>折扣</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[折扣]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>折扣</remote-alias>
+              <ordinal>15</ordinal>
+              <family>订单</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>数量</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[数量]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>数量</remote-alias>
+              <ordinal>16</ordinal>
+              <family>订单</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>销售额</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[销售额]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>销售额</remote-alias>
+              <ordinal>17</ordinal>
+              <family>订单</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2375</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>毛利润</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[毛利润]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>毛利润</remote-alias>
+              <ordinal>18</ordinal>
+              <family>订单</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1522</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[订单_F203EFB5A08344C5A5370BB68AC6DB1B]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[usr:Calculation_0324369498947589:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;盈利品类&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;亏损品类&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[yr:订单日期:ok]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>2020</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>2023</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>2022</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>2021</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;中国&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <filter class='categorical' column='[yr:订单日期:ok]' filter-group='2'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[yr:订单日期:ok]' member='2020' />
+          <groupfilter function='member' level='[yr:订单日期:ok]' member='2021' />
+          <groupfilter function='member' level='[yr:订单日期:ok]' member='2022' />
+          <groupfilter function='member' level='[yr:订单日期:ok]' member='2023' />
+        </groupfilter>
+      </filter>
+      <object-graph>
+        <objects>
+          <object caption='订单' id='订单_F203EFB5A08344C5A5370BB68AC6DB1B'>
+            <properties context=''>
+              <relation connection='excel-direct.1itm9mv0ki084x17ke4ys0i7g3z4' name='订单' table='[订单$]' type='table'>
+                <columns gridOrigin='A1:S9944:no:A1:S9944:0' header='yes' outcome='6'>
+                  <column datatype='string' name='订单 Id' ordinal='0' />
+                  <column datatype='string' name='产品名称' ordinal='1' />
+                  <column datatype='string' name='制造商' ordinal='2' />
+                  <column datatype='string' name='类别' ordinal='3' />
+                  <column datatype='string' name='子类别' ordinal='4' />
+                  <column datatype='string' name='国家' ordinal='5' />
+                  <column datatype='string' name='区域' ordinal='6' />
+                  <column datatype='string' name='省/自治区' ordinal='7' />
+                  <column datatype='string' name='城市' ordinal='8' />
+                  <column datatype='string' name='客户名称' ordinal='9' />
+                  <column datatype='string' name='客户类型' ordinal='10' />
+                  <column datatype='date' name='订单日期' ordinal='11' />
+                  <column datatype='date' name='发货日期' ordinal='12' />
+                  <column datatype='string' name='装运模式' ordinal='13' />
+                  <column datatype='integer' name='利润' ordinal='14' />
+                  <column datatype='real' name='折扣' ordinal='15' />
+                  <column datatype='integer' name='数量' ordinal='16' />
+                  <column datatype='integer' name='销售额' ordinal='17' />
+                  <column datatype='integer' name='毛利润' ordinal='18' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='筛选器1' name='[Action1_E5DFFFF20DF7410AA4D1A99B8EA3F6EE]'>
+      <source dashboard='期末考试' type='sheet' />
+      <link caption='筛选器1' delimiter=',' escape='\' expression='tsl:%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95?%5Bfederated.1sdajq11ony9yj195d75z14rs61q%5D.%5Byr%3A%E8%AE%A2%E5%8D%95%E6%97%A5%E6%9C%9F%3Aok%5D~s0=&lt;[federated.1sdajq11ony9yj195d75z14rs61q].[yr:订单日期:ok]~na&gt;' include-null='true' multi-select='true' url-escape='true' />
+      <command command='tsc:tsl-filter'>
+        <param name='target' value='期末考试' />
+      </command>
+    </action>
+    <action caption='筛选器 1 (已生成)' name='[Action2_671ECBE273384CC59B5C69F509496884]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='期末考试' type='sheet' worksheet='工作表 1' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='期末考试' />
+      </command>
+    </action>
+    <action caption='筛选器 3 (已生成)' name='[Action4_C2D438ED70AA4FCE922AEDF199821BFF]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='期末考试' type='sheet' worksheet='工作表 2' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='期末考试' />
+      </command>
+    </action>
+    <action caption='筛选器 4 (已生成)' name='[Action5_A4160B1F7D534DBF8895BEE9F9D0BD83]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='期末考试' type='sheet' worksheet='工作表 4' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='期末考试' />
+      </command>
+    </action>
+    <datasources>
+      <datasource caption='订单 (超市数据)' name='federated.1sdajq11ony9yj195d75z14rs61q' />
+    </datasources>
+    <datasource-dependencies datasource='federated.1sdajq11ony9yj195d75z14rs61q'>
+      <column-instance column='[订单日期]' derivation='Year' name='[yr:订单日期:ok]' pivot='key' type='ordinal' />
+      <column datatype='date' name='[订单日期]' role='dimension' type='ordinal' />
+    </datasource-dependencies>
+  </actions>
+  <worksheets>
+    <worksheet name='工作表 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1'>超市月度利润趋势&amp;环比增速</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='订单 (超市数据)' name='federated.1sdajq11ony9yj195d75z14rs61q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1sdajq11ony9yj195d75z14rs61q'>
+            <column caption='环比利润增速' datatype='real' name='[Calculation_0324369494241280]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='(sum([利润])-lookup(sum([利润]),-1))/ABS(lookup(sum([利润]),-1))'>
+                <table-calc ordering-type='Rows' />
+              </calculation>
+            </column>
+            <column-instance column='[订单日期]' derivation='Month' name='[mn:订单日期:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[利润]' derivation='Sum' name='[sum:利润:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0324369494241280]' derivation='User' name='[usr:Calculation_0324369494241280:qk:1]' pivot='key' type='quantitative'>
+              <table-calc ordering-field='[federated.1sdajq11ony9yj195d75z14rs61q].[mn:订单日期:qk]' ordering-type='Field' />
+            </column-instance>
+            <column-instance column='[订单日期]' derivation='Year' name='[yr:订单日期:ok]' pivot='key' type='ordinal' />
+            <column datatype='integer' name='[利润]' role='measure' type='quantitative' />
+            <column datatype='date' name='[订单日期]' role='dimension' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.1sdajq11ony9yj195d75z14rs61q].[mn:订单日期:qk]' included-values='in-range' />
+          <filter class='quantitative' column='[federated.1sdajq11ony9yj195d75z14rs61q].[sum:利润:qk]' included-values='in-range' />
+          <filter class='quantitative' column='[federated.1sdajq11ony9yj195d75z14rs61q].[usr:Calculation_0324369494241280:qk:1]' included-values='all' />
+          <filter class='categorical' column='[federated.1sdajq11ony9yj195d75z14rs61q].[yr:订单日期:ok]' filter-group='3'>
+            <groupfilter function='level-members' level='[yr:订单日期:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1sdajq11ony9yj195d75z14rs61q].[sum:利润:qk]</column>
+            <column>[federated.1sdajq11ony9yj195d75z14rs61q].[usr:Calculation_0324369494241280:qk:1]</column>
+            <column>[federated.1sdajq11ony9yj195d75z14rs61q].[yr:订单日期:ok]</column>
+            <column>[federated.1sdajq11ony9yj195d75z14rs61q].[mn:订单日期:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1sdajq11ony9yj195d75z14rs61q].[usr:Calculation_0324369494241280:qk:1]' value='p0.00%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.1sdajq11ony9yj195d75z14rs61q].[yr:订单日期:ok]' />
+              <text column='[federated.1sdajq11ony9yj195d75z14rs61q].[usr:Calculation_0324369494241280:qk:1]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1sdajq11ony9yj195d75z14rs61q].[sum:利润:qk]</rows>
+        <cols>[federated.1sdajq11ony9yj195d75z14rs61q].[mn:订单日期:qk]</cols>
+      </table>
+      <simple-id uuid='{12D43E8D-2638-4767-89FC-511E239418A0}' />
+    </worksheet>
+    <worksheet name='工作表 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1'>区域*产品类别利润热力分布</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='订单 (超市数据)' name='federated.1sdajq11ony9yj195d75z14rs61q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1sdajq11ony9yj195d75z14rs61q'>
+            <column caption='类别整体总利润' datatype='integer' name='[Calculation_0324369497870338]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{fixed[类别]:sum([利润])}' />
+            </column>
+            <column-instance column='[订单日期]' derivation='Month' name='[mn:订单日期:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[区域]' derivation='None' name='[none:区域:nk]' pivot='key' type='nominal' />
+            <column-instance column='[类别]' derivation='None' name='[none:类别:nk]' pivot='key' type='nominal' />
+            <column-instance column='[订单日期]' derivation='None' name='[none:订单日期:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0324369497870338]' derivation='Sum' name='[sum:Calculation_0324369497870338:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[利润]' derivation='Sum' name='[sum:利润:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[订单日期]' derivation='Year' name='[yr:订单日期:ok]' pivot='key' type='ordinal' />
+            <column datatype='integer' name='[利润]' role='measure' type='quantitative' />
+            <column datatype='string' name='[区域]' role='dimension' type='nominal' />
+            <column datatype='string' name='[类别]' role='dimension' type='nominal' />
+            <column datatype='date' name='[订单日期]' role='dimension' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1sdajq11ony9yj195d75z14rs61q].[Action (YEAR(订单日期),MONTH(订单日期))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action2_671ECBE273384CC59B5C69F509496884]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[yr:订单日期:ok]' />
+              <groupfilter function='level-members' level='[mn:订单日期:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='quantitative' column='[federated.1sdajq11ony9yj195d75z14rs61q].[none:订单日期:qk]' included-values='in-range'>
+            <min>#2020-01-01#</min>
+            <max>#2023-12-30#</max>
+          </filter>
+          <filter class='categorical' column='[federated.1sdajq11ony9yj195d75z14rs61q].[yr:订单日期:ok]' filter-group='3'>
+            <groupfilter function='level-members' level='[yr:订单日期:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1sdajq11ony9yj195d75z14rs61q].[none:订单日期:qk]</column>
+            <column>[federated.1sdajq11ony9yj195d75z14rs61q].[Action (YEAR(订单日期),MONTH(订单日期))]</column>
+            <column>[federated.1sdajq11ony9yj195d75z14rs61q].[yr:订单日期:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.1sdajq11ony9yj195d75z14rs61q].[none:类别:nk]' value='19' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' center='0' field='[federated.1sdajq11ony9yj195d75z14rs61q].[sum:利润:qk]' num-steps='5' palette='red_green_diverging_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.1sdajq11ony9yj195d75z14rs61q].[sum:利润:qk]' />
+              <lod column='[federated.1sdajq11ony9yj195d75z14rs61q].[sum:Calculation_0324369497870338:qk]' />
+              <text column='[federated.1sdajq11ony9yj195d75z14rs61q].[sum:利润:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1sdajq11ony9yj195d75z14rs61q].[none:类别:nk]</rows>
+        <cols>[federated.1sdajq11ony9yj195d75z14rs61q].[none:区域:nk]</cols>
+      </table>
+      <simple-id uuid='{7C56A82F-ED2A-4FF3-BCF4-0335FD499C2E}' />
+    </worksheet>
+    <worksheet name='工作表 3'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1'>各细分产品利润排名</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='订单 (超市数据)' name='federated.1sdajq11ony9yj195d75z14rs61q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1sdajq11ony9yj195d75z14rs61q'>
+            <column caption='利润排名' datatype='integer' name='[Calculation_0324369498685443]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='rank(sum([利润]))'>
+                <table-calc ordering-type='Rows' />
+              </calculation>
+            </column>
+            <column caption='盈亏标签' datatype='string' name='[Calculation_0324369498947589]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='if sum([利润])&gt;0 then &quot;盈利品类&quot; else &quot;亏损品类&quot; end' />
+            </column>
+            <column-instance column='[订单日期]' derivation='Month' name='[mn:订单日期:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[子类别]' derivation='None' name='[none:子类别:nk]' pivot='key' type='nominal' />
+            <column-instance column='[订单日期]' derivation='None' name='[none:订单日期:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[利润]' derivation='Sum' name='[sum:利润:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0324369498685443]' derivation='User' name='[usr:Calculation_0324369498685443:qk:4]' pivot='key' type='quantitative'>
+              <table-calc ordering-field='[federated.1sdajq11ony9yj195d75z14rs61q].[子类别]' ordering-type='Field' />
+            </column-instance>
+            <column-instance column='[Calculation_0324369498947589]' derivation='User' name='[usr:Calculation_0324369498947589:nk]' pivot='key' type='nominal' />
+            <column-instance column='[订单日期]' derivation='Year' name='[yr:订单日期:ok]' pivot='key' type='ordinal' />
+            <column datatype='integer' name='[利润]' role='measure' type='quantitative' />
+            <column datatype='string' name='[子类别]' role='dimension' type='nominal' />
+            <column datatype='date' name='[订单日期]' role='dimension' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1sdajq11ony9yj195d75z14rs61q].[Action (YEAR(订单日期),MONTH(订单日期))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action2_671ECBE273384CC59B5C69F509496884]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[yr:订单日期:ok]' />
+              <groupfilter function='level-members' level='[mn:订单日期:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='quantitative' column='[federated.1sdajq11ony9yj195d75z14rs61q].[none:订单日期:qk]' included-values='in-range'>
+            <min>#2020-01-01#</min>
+            <max>#2023-12-30#</max>
+          </filter>
+          <filter class='categorical' column='[federated.1sdajq11ony9yj195d75z14rs61q].[yr:订单日期:ok]' filter-group='3'>
+            <groupfilter function='level-members' level='[yr:订单日期:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1sdajq11ony9yj195d75z14rs61q].[none:子类别:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1sdajq11ony9yj195d75z14rs61q].[sum:利润:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1sdajq11ony9yj195d75z14rs61q].[none:订单日期:qk]</column>
+            <column>[federated.1sdajq11ony9yj195d75z14rs61q].[Action (YEAR(订单日期),MONTH(订单日期))]</column>
+            <column>[federated.1sdajq11ony9yj195d75z14rs61q].[yr:订单日期:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1sdajq11ony9yj195d75z14rs61q].[usr:Calculation_0324369498947589:nk]' />
+              <text column='[federated.1sdajq11ony9yj195d75z14rs61q].[usr:Calculation_0324369498685443:qk:4]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1sdajq11ony9yj195d75z14rs61q].[none:子类别:nk]</rows>
+        <cols>[federated.1sdajq11ony9yj195d75z14rs61q].[sum:利润:qk]</cols>
+      </table>
+      <simple-id uuid='{CDEED9A0-C286-4DE2-A2FA-1CC0653A1A42}' />
+    </worksheet>
+    <worksheet name='工作表 4'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1'>折扣力度与单品利润散点分析</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='订单 (超市数据)' name='federated.1sdajq11ony9yj195d75z14rs61q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1sdajq11ony9yj195d75z14rs61q'>
+            <column caption='全品类平均利润' datatype='real' name='[Calculation_0324369500336134]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='window_avg(sum([利润]))'>
+                <table-calc ordering-type='Rows' />
+              </calculation>
+            </column>
+            <column-instance column='[订单日期]' derivation='Month' name='[mn:订单日期:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[类别]' derivation='None' name='[none:类别:nk]' pivot='key' type='nominal' />
+            <column-instance column='[订单日期]' derivation='None' name='[none:订单日期:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[利润]' derivation='Sum' name='[sum:利润:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[折扣]' derivation='Sum' name='[sum:折扣:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0324369500336134]' derivation='User' name='[usr:Calculation_0324369500336134:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' />
+            </column-instance>
+            <column-instance column='[订单日期]' derivation='Year' name='[yr:订单日期:ok]' pivot='key' type='ordinal' />
+            <column datatype='integer' name='[利润]' role='measure' type='quantitative' />
+            <column datatype='real' name='[折扣]' role='measure' type='quantitative' />
+            <column datatype='string' name='[类别]' role='dimension' type='nominal' />
+            <column datatype='date' name='[订单日期]' role='dimension' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1sdajq11ony9yj195d75z14rs61q].[Action (YEAR(订单日期),MONTH(订单日期))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action2_671ECBE273384CC59B5C69F509496884]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[yr:订单日期:ok]' />
+              <groupfilter function='level-members' level='[mn:订单日期:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='quantitative' column='[federated.1sdajq11ony9yj195d75z14rs61q].[none:订单日期:qk]' included-values='in-range'>
+            <min>#2020-01-01#</min>
+            <max>#2023-12-30#</max>
+          </filter>
+          <filter class='categorical' column='[federated.1sdajq11ony9yj195d75z14rs61q].[yr:订单日期:ok]' filter-group='3'>
+            <groupfilter function='level-members' level='[yr:订单日期:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1sdajq11ony9yj195d75z14rs61q].[none:订单日期:qk]</column>
+            <column>[federated.1sdajq11ony9yj195d75z14rs61q].[Action (YEAR(订单日期),MONTH(订单日期))]</column>
+            <column>[federated.1sdajq11ony9yj195d75z14rs61q].[yr:订单日期:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+            <format attr='fill-above' id='refline1' value='#00000000' />
+            <format attr='fill-below' id='refline1' value='#00000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.1sdajq11ony9yj195d75z14rs61q].[none:类别:nk]' />
+              <lod column='[federated.1sdajq11ony9yj195d75z14rs61q].[usr:Calculation_0324369500336134:qk]' />
+            </encodings>
+            <reference-line axis-column='[federated.1sdajq11ony9yj195d75z14rs61q].[sum:利润:qk]' enable-instant-analytics='true' formula='average' id='refline1' label='全品类平均利润' label-type='custom' probability='95' scope='per-table' value-column='[federated.1sdajq11ony9yj195d75z14rs61q].[usr:Calculation_0324369500336134:qk]' z-order='1' />
+          </pane>
+        </panes>
+        <rows>[federated.1sdajq11ony9yj195d75z14rs61q].[sum:利润:qk]</rows>
+        <cols>[federated.1sdajq11ony9yj195d75z14rs61q].[sum:折扣:qk]</cols>
+      </table>
+      <simple-id uuid='{79902C49-47A4-4DAA-A124-1CEEAC45D720}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='期末考试'>
+      <style />
+      <size maxheight='800' maxwidth='1200' minheight='800' minwidth='1200' sizing-mode='fixed' />
+      <datasources>
+        <datasource caption='订单 (超市数据)' name='federated.1sdajq11ony9yj195d75z14rs61q' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1sdajq11ony9yj195d75z14rs61q'>
+        <column-instance column='[订单日期]' derivation='Year' name='[yr:订单日期:ok]' pivot='key' type='ordinal' />
+        <column datatype='date' name='[订单日期]' role='dimension' type='ordinal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='29375' id='7' param='horz' type-v2='layout-flow' w='78416' x='667' y='40250'>
+            <zone h='29375' id='5' type-v2='layout-basic' w='44583' x='667' y='40250'>
+              <zone h='24688' id='9' name='工作表 2' w='44583' x='667' y='40250'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='4687' id='10' name='工作表 2' pane-specification-id='0' param='[federated.1sdajq11ony9yj195d75z14rs61q].[sum:利润:qk]' type-v2='color' w='44583' x='667' y='64938'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='406' h='29375' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='33833' x='45250' y='40250'>
+              <zone h='8562' id='11' name='工作表 4' w='33833' x='45250' y='40250'>
+                <layout-cache minheight='198' minwidth='174' type-h='scalable' type-w='scalable' />
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8562' id='12' name='工作表 4' pane-specification-id='0' param='[federated.1sdajq11ony9yj195d75z14rs61q].[none:类别:nk]' type-v2='color' w='33833' x='45250' y='48812'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone fixed-size='24' h='4000' id='8' is-fixed='true' name='工作表 1' pane-specification-id='0' param='[federated.1sdajq11ony9yj195d75z14rs61q].[yr:订单日期:ok]' type-v2='color' w='33833' x='45250' y='57374'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8251' id='19' name='工作表 3' pane-specification-id='0' param='[federated.1sdajq11ony9yj195d75z14rs61q].[usr:Calculation_0324369498947589:nk]' type-v2='color' w='33833' x='45250' y='61374'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='33750' id='3' name='工作表 1' w='86833' x='667' y='6500'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='39250' id='17' mode='checkdropdown' name='工作表 1' param='[federated.1sdajq11ony9yj195d75z14rs61q].[yr:订单日期:ok]' type-v2='filter' values='database' w='11833' x='87500' y='1000'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='29375' id='18' name='工作表 3' w='20250' x='79083' y='40250'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='5500' id='20' type-v2='text' w='86833' x='667' y='1000'>
+            <formatted-text>
+              <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Microsoft YaHei' fontsize='11'>超市利润多维可视化经营分析</run>
+              <run>Æ&#10;</run>
+              <run fontcolor='#000000' fontname='Microsoft YaHei' fontsize='8'>本仪表盘从时间趋势、区域品类、细分单品、折扣力度四个维度拆解超市盈利数据，区分盈利 / 亏损产品，辅助经营决策。</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='29375' id='21' type-v2='text' w='98666' x='667' y='69625'>
+            <formatted-text>
+              <run fontcolor='#000000' fontname='Microsoft YaHei' fontsize='6'>核心发现</run>
+              <run>Æ&#10;</run>
+              <run fontcolor='#000000' fontname='Microsoft YaHei' fontsize='6'>时间维度：每年第四季度利润最高，但部分月份受大折扣影响利润环比下滑</run>
+              <run>Æ&#10;</run>
+              <run fontcolor='#000000' fontname='Microsoft YaHei' fontsize='6'>区域维度：西部、东部区域盈利最强；中部地区办公用品亏损严重</run>
+              <run>Æ&#10;</run>
+              <run fontcolor='#000000' fontname='Microsoft YaHei' fontsize='6'>品类维度：办公用品整体盈利，家具类多个子品类持续亏损；折扣越高，单品利润显著走低</run>
+              <run>Æ&#10;</run>
+              <run fontcolor='#000000' fontname='Microsoft YaHei' fontsize='6'>经营优化建议</run>
+              <run>Æ&#10;</run>
+              <run fontcolor='#000000' fontname='Microsoft YaHei' fontsize='6'>亏损家具品类：降低常规折扣力度，减少大额打折促销</run>
+              <run>Æ&#10;</run>
+              <run fontcolor='#000000' fontname='Microsoft YaHei' fontsize='6'>中部区域：针对办公用品调整进货成本，优化定价策略</run>
+              <run>Æ&#10;</run>
+              <run fontcolor='#000000' fontname='Microsoft YaHei' fontsize='6'>月度运营：避开高折扣活动叠加月末，防止利润大幅环比下跌</run>
+              <run>Æ&#10;</run>
+              <run fontcolor='#000000' fontname='Microsoft YaHei' fontsize='6'>重点运营：加大高盈利子品类营销投入，缩减亏损 SKU 库存</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='1' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000' />
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{53484756-29A1-49E0-9F0B-489424C034EB}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='dashboard' maximized='true' name='期末考试'>
+      <viewpoints>
+        <viewpoint name='工作表 1'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='工作表 2' />
+        <viewpoint name='工作表 3' />
+        <viewpoint name='工作表 4'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='21' />
+      <simple-id uuid='{41DBC1DB-AE2B-4ABD-BEB7-5C7786F703FC}' />
+    </window>
+    <window class='worksheet' hidden='true' name='工作表 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1sdajq11ony9yj195d75z14rs61q].[yr:订单日期:ok]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{46477316-5F33-449E-A837-A66E6B584829}' />
+    </window>
+    <window class='worksheet' hidden='true' name='工作表 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1sdajq11ony9yj195d75z14rs61q].[sum:利润:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{DD3830E4-86AE-478A-9B35-04AF7FDFA1B3}' />
+    </window>
+    <window class='worksheet' hidden='true' name='工作表 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1sdajq11ony9yj195d75z14rs61q].[usr:Calculation_0324369498947589:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E9E3C2DA-DCAD-43F5-A462-23579397DD0F}' />
+    </window>
+    <window class='worksheet' hidden='true' name='工作表 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1sdajq11ony9yj195d75z14rs61q].[none:类别:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{EE5FCF45-4312-44C2-A803-051828900AAF}' />
+    </window>
+  </windows>
+</workbook>
